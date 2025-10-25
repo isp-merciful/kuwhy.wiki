@@ -13,6 +13,7 @@ KUWHY is a web platform for Kasetsart University students to connect, collaborat
 ---
 
 ## Project Documentation
+* [Project Document](https://docs.google.com/document/d/131_PXGYz7tKTbDQGwVTPiXUC1EjhQ9EdugwcNyNUobY/edit?usp=sharing)
 
 ### Overview
 KUWHY aims to provide a central hub for KU students to:
@@ -52,20 +53,27 @@ KUWHY aims to provide a central hub for KU students to:
 ## Iteration Presentations
 
 ### Iteration 1
-- Goals & Objectives
-- Features Implemented: Login, Registration, Basic Feed
-- Demo Video: *(YouTube Link)*
-- Screenshots: *(Insert here)*
+#### Goals
+- Establish the core project structure and workflow.
+- Implement basic user authentication (login and registration).
+- Enable users to create and post casual notes.
+- Set up a starter page to provide a foundation for future features.
+- Demo Video: *[Iteration 1 Presentation](https://www.youtube.com/watch?v=-kIwVKTTAkA)
 
 ### Iteration 2
-- Added: Groups, Polls, Blogs
-- Demo Video: *(YouTube Link)*
-- Screenshots: *(Insert here)*
+#### Goals
+- Integrate Google login for secure authentication.
+- Add Community Blog and Q&A features for user interaction.
+- Develop a functional prototype with core features: Q&A, blog, and admin page.
+- Refine project management using Jira based on feedback from professors and TAs.
+- Demo Video: *[Iteration 2 Presentation](https://youtu.be/FUl6rNU6EiE?si=ku89KkIwvy0TvFfR)*
 
 ### Iteration 3
-- Completed: Profile Settings, Notifications, Admin Panel
-- Demo Video: *(YouTube Link)*
-- Screenshots: *(Insert here)*
+#### Goals
+- Add notifications system to keep users updated.
+- Enhance authentication and security measures.
+- Containerize the application using Docker for easier deployment.
+- Demo Video: *[Iteration 3 Presentation](https://youtu.be/1fFkATymeag?si=36GwJlWetsgoUnSg)
 
 ---
 
@@ -133,9 +141,10 @@ npm start
 ---
 
 ## Changelog
-- **v1.0 (Iteration 1):** Login, Registration, Basic Feed
-- **v1.1 (Iteration 2):** Groups, Polls, Blogs
-- **v1.2 (Iteration 3):** Profile Settings, Notifications, Admin Panel
+- **v1.0 (Iteration 1):** Groups, Polls, Blogs, Basic Feed
+- **v1.1 (Iteration 2):** Admin Panel, Post and reply Blog
+- **v1.2 (Iteration 3):** Authentication, Notifications, Docker
+- **v1.3 (Iteration 4):** Profile Settings, Credential Login, Add Pages and Improve design
 
 ---
 
