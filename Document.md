@@ -1,7 +1,5 @@
 # KUWHY Wiki – Group 13 “Merciful"
 
-## Home
-
 Welcome to the official KUWHY project Wiki!
 KUWHY is a web platform for Kasetsart University students to connect, collaborate, and share ideas across faculties.
 
