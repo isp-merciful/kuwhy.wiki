@@ -58,7 +58,7 @@ KUWHY aims to provide a central hub for KU students to:
 - Implement basic user authentication (login and registration).
 - Enable users to create and post casual notes.
 - Set up a starter page to provide a foundation for future features.
-- Demo Video: *[Iteration 1 Presentation](https://www.youtube.com/watch?v=-kIwVKTTAkA)
+- Demo Video: *[Iteration 1 Presentation](https://www.youtube.com/watch?v=-kIwVKTTAkA)*
 
 ### Iteration 2
 #### Goals
@@ -71,10 +71,14 @@ KUWHY aims to provide a central hub for KU students to:
 ### Iteration 3
 #### Goals
 - Add notifications system to keep users updated.
-- Enhance authentication and security measures.
+- Completed: Enhance authentication and security measures.
 - Containerize the application using Docker for easier deployment.
-- Demo Video: *[Iteration 3 Presentation](https://youtu.be/1fFkATymeag?si=36GwJlWetsgoUnSg)
+- Demo Video: *[Iteration 3 Presentation](https://youtu.be/1fFkATymeag?si=36GwJlWetsgoUnSg)*
 
+### Iteration 4
+#### Goals
+- Add: About us page, Profile Setting page
+- Feature: Credential login and OAuth
 ---
 
 ## Development Guides
