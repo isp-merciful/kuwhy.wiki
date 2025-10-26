@@ -29,7 +29,7 @@ KUWHY aims to provide a central hub for KU students to:
 - **Authentication:** Google OAuth & Email Login
 
 ### ER Diagrams
-*(Insert diagrams here)*
+[ER Diagrams and description](https://github.com/isp-merciful/kuwhy/wiki/Entity%E2%80%93Relationship-Diagram-(ERD))
 
 ### API Endpoints
 | Method | Endpoint | Description |
