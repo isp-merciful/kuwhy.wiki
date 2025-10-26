@@ -1,6 +1,6 @@
 # 🧩 Entity–Relationship Diagram (ERD)
 
-This ER diagram represents the database structure of the **ISP Graveyard Project** (KUWhy).  
+This ER diagram represents the database structure of the **ISP Project** (KUWhy).  
 It integrates NextAuth.js authentication with the platform’s user-generated content features — Blogs, Notes, Comments, and Notifications.
 
 ```mermaid
