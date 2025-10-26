@@ -38,7 +38,6 @@ KUWHY aims to provide a central hub for KU students to:
 | PUT    | /api/profile | Update profile information |
 | POST   | /api/posts   | Create new post |
 
-*(Add more endpoints here)*
 
 ### Database Schema
 | Table  | Fields |
