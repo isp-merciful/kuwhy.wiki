@@ -78,6 +78,13 @@ KUWHY aims to provide a central hub for KU students to:
 #### Goals
 - Add: About us page, Profile Setting page
 - Feature: Credential login and OAuth
+- Demo Video: *[Iteration 4 Presentation](https://youtu.be/PTpsgiO_zYg?si=sL44ek6UUPd4fbGJ)*
+
+### Iteration 5
+- Demo Video: *[Iteration 5 Presentation](https://youtu.be/oZNtN2JFQoU?si=msE1ztLNJFdoCxTS)*
+- Completed: We refined the UI to be cleaner and easier to use,
+added middleware for role-based access — like Admin or Member,
+and made the user profile interactions smoother.
 ---
 
 ## Development Guides
